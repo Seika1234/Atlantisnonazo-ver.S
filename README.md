@@ -56,11 +56,16 @@
 
 ・スターはミスしたときに加え、ボン自爆すると消失(これには一応理由があります)
 
-## スクリーンショット
+## ☆スクリーンショット
+
 
 <img width="252" height="224" alt="001" src="https://github.com/user-attachments/assets/a77c4b83-dc02-4a77-b025-22613e83705b" />
 <img width="252" height="224" alt="018" src="https://github.com/user-attachments/assets/a0cca3af-8c68-4271-8e52-2167e6e1f146" />
 <img width="252" height="224" alt="002" src="https://github.com/user-attachments/assets/1c35d7ce-c0e7-4240-8b45-1f352b41fd12" />
+<img width="252" height="224" alt="006" src="https://github.com/user-attachments/assets/fed83700-06c9-4919-8b5d-a0b6958330cb" />
+<img width="252" height="224" alt="013" src="https://github.com/user-attachments/assets/97307cd8-5ef8-4a3b-a485-ca02d8f41d76" />
+
+
 
 
 2026年12月1日　ver1.0公開
