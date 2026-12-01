@@ -1,3 +1,6 @@
+<img width="540" height="480" alt="018" src="https://github.com/user-attachments/assets/a0cca3af-8c68-4271-8e52-2167e6e1f146" />
+<img width="540" height="480" alt="018" src="https://github.com/user-attachments/assets/20a2fc98-b6dc-44b4-9c20-a4ad08077491" />
+<img width="540" height="480" alt="018" src="https://github.com/user-attachments/assets/40688faf-4318-460c-bf43-fe8109aaa5a3" />
 #  改造「アトランチスの謎S」
 
 
