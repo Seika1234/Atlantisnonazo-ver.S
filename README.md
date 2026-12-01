@@ -1,6 +1,4 @@
-<img width="540" height="480" alt="018" src="https://github.com/user-attachments/assets/a0cca3af-8c68-4271-8e52-2167e6e1f146" />
-<img width="540" height="480" alt="018" src="https://github.com/user-attachments/assets/20a2fc98-b6dc-44b4-9c20-a4ad08077491" />
-<img width="540" height="480" alt="018" src="https://github.com/user-attachments/assets/40688faf-4318-460c-bf43-fe8109aaa5a3" />
+
 #  改造「アトランチスの謎S」
 
 
@@ -61,6 +59,8 @@
 ## スクリーンショット
 
 <img width="541" height="480" alt="001" src="https://github.com/user-attachments/assets/a77c4b83-dc02-4a77-b025-22613e83705b" />
+<img width="540" height="480" alt="018" src="https://github.com/user-attachments/assets/a0cca3af-8c68-4271-8e52-2167e6e1f146" />
+<img width="540" height="480" alt="002" src="https://github.com/user-attachments/assets/1c35d7ce-c0e7-4240-8b45-1f352b41fd12" />
 
 
 2026年12月1日　ver1.0公開
